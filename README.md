@@ -1,2 +1,2 @@
 # bioinformatics-tutorials
-ioinformatics learning — Python, R, structural biology, microbiome and RNA-seq tutorials
+bioinformatics learning — Python, R, structural biology, microbiome and RNA-seq tutorials
