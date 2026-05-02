@@ -1,0 +1,299 @@
+=================================================================
+  SNP PATHOGENICITY REPORT
+  Generated : 2026-04-26 18:12:28
+  Gene      : TP53
+  Database  : NCBI ClinVar
+  Total DB  : 3920 variants  |  Analysed: 40
+=================================================================
+
+--- SUMMARY ---
+  🟠 Likely Pathogenic                      :  19  ███████████████████
+  🔴 Pathogenic                             :  13  █████████████
+  ⚪ Uncertain Significance                 :   8  ████████
+
+--- DETAILED VARIANT LIST ---
+
+[01] Variant ID   : 4055875
+     Change       : NM_000546.6(TP53):c.816_864del (p.Arg273fs)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[02] Variant ID   : 3893309
+     Change       : NM_000546.6(TP53):c.404G>C (p.Cys135Ser)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[03] Variant ID   : 3773928
+     Change       : NM_000546.6(TP53):c.-26G>A
+     Type         : N/A
+     Significance : ⚪ Uncertain Significance  (Uncertain significance)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[04] Variant ID   : 3766516
+     Change       : NM_000546.6(TP53):c.441_442insCTTC (p.Asp148fs)
+     Type         : N/A
+     Significance : 🔴 Pathogenic  (Pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[05] Variant ID   : 3366184
+     Change       : NM_000546.6(TP53):c.156_163del (p.Gln52fs)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[06] Variant ID   : 3340289
+     Change       : NM_000546.6(TP53):c.293del (p.Pro98fs)
+     Type         : N/A
+     Significance : 🔴 Pathogenic  (Pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[07] Variant ID   : 3252121
+     Change       : NM_000546.6(TP53):c.762del (p.Ile255fs)
+     Type         : N/A
+     Significance : 🔴 Pathogenic  (Pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[08] Variant ID   : 2578312
+     Change       : NM_000546.6(TP53):c.645_662del (p.Ser215_Glu221delinsArg)
+     Type         : N/A
+     Significance : ⚪ Uncertain Significance  (Uncertain significance)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[09] Variant ID   : 1879359
+     Change       : NM_000546.6(TP53):c.420_431del (p.Cys141_Gln144del)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[10] Variant ID   : 1315778
+     Change       : NM_000546.6(TP53):c.-28-3C>G
+     Type         : N/A
+     Significance : ⚪ Uncertain Significance  (Uncertain significance)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[11] Variant ID   : 1191520
+     Change       : NM_000546.6(TP53):c.578_580delinsCAGACCTAAA (p.His193fs)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[12] Variant ID   : 871292
+     Change       : NM_000546.6(TP53):c.927del (p.Asn310fs)
+     Type         : N/A
+     Significance : 🔴 Pathogenic  (Pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[13] Variant ID   : 811280
+     Change       : NM_000546.6(TP53):c.416del (p.Lys139fs)
+     Type         : N/A
+     Significance : 🔴 Pathogenic  (Pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[14] Variant ID   : 633020
+     Change       : NM_000546.6(TP53):c.557_559+2delinsGGGG
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[15] Variant ID   : 633019
+     Change       : NM_000546.6(TP53):c.559+2del
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[16] Variant ID   : 592196
+     Change       : NM_000546.6(TP53):c.314del (p.Gly105fs)
+     Type         : N/A
+     Significance : 🔴 Pathogenic  (Pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[17] Variant ID   : 545786
+     Change       : NM_000546.6(TP53):c.514_517dup (p.Val173fs)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[18] Variant ID   : 545773
+     Change       : NM_000546.6(TP53):c.247_256del (p.Ala83fs)
+     Type         : N/A
+     Significance : 🔴 Pathogenic  (Pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[19] Variant ID   : 492753
+     Change       : NM_000546.6(TP53):c.116_117del (p.Ala39fs)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[20] Variant ID   : 492751
+     Change       : NM_000546.6(TP53):c.400_401insG (p.Phe134fs)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[21] Variant ID   : 492750
+     Change       : NM_000546.6(TP53):c.469_476del (p.Val157fs)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[22] Variant ID   : 492745
+     Change       : NM_000546.6(TP53):c.896_909del (p.Leu299fs)
+     Type         : N/A
+     Significance : 🔴 Pathogenic  (Pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[23] Variant ID   : 492744
+     Change       : NM_000546.6(TP53):c.970del (p.Asp324fs)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[24] Variant ID   : 449749
+     Change       : NM_000546.6(TP53):c.128T>A (p.Leu43Ter)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[25] Variant ID   : 429829
+     Change       : NM_000546.6(TP53):c.90_91insA (p.Val31fs)
+     Type         : N/A
+     Significance : 🔴 Pathogenic  (Pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[26] Variant ID   : 429707
+     Change       : NM_000546.6(TP53):c.716_717insT (p.Ser240fs)
+     Type         : N/A
+     Significance : 🔴 Pathogenic  (Pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[27] Variant ID   : 418519
+     Change       : NM_000546.6(TP53):c.1151_1153delinsG (p.Met384fs)
+     Type         : N/A
+     Significance : ⚪ Uncertain Significance  (Uncertain significance)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[28] Variant ID   : 245980
+     Change       : NM_000546.6(TP53):c.*16G>T
+     Type         : N/A
+     Significance : ⚪ Uncertain Significance  (Uncertain significance)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[29] Variant ID   : 182956
+     Change       : NM_000546.6(TP53):c.1125del (p.Gln375fs)
+     Type         : N/A
+     Significance : 🔴 Pathogenic  (Pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[30] Variant ID   : 4532983
+     Change       : NM_000546.6(TP53):c.713_714delinsA (p.Met237_Cys238insTer)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[31] Variant ID   : 4532982
+     Change       : NM_000546.6(TP53):c.342_355delinsC (p.Leu114fs)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[32] Variant ID   : 4082532
+     Change       : NM_000546.6(TP53):c.771_772delinsAA (p.Glu258Lys)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[33] Variant ID   : 3572143
+     Change       : NM_000546.6(TP53):c.560-28_560-1del
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[34] Variant ID   : 3572140
+     Change       : NM_000546.6(TP53):c.448_455del (p.Thr150fs)
+     Type         : N/A
+     Significance : 🔴 Pathogenic  (Pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[35] Variant ID   : 3572139
+     Change       : NM_000546.6(TP53):c.131_143del (p.Met44fs)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[36] Variant ID   : 3337086
+     Change       : NM_000546.6(TP53):c.-21_672+21del
+     Type         : N/A
+     Significance : 🔴 Pathogenic  (Pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[37] Variant ID   : 100816
+     Change       : NM_000546.6(TP53):c.887A>G (p.His296Arg)
+     Type         : N/A
+     Significance : 🟠 Likely Pathogenic  (Likely pathogenic)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[38] Variant ID   : 43592
+     Change       : NM_000546.6(TP53):c.718_741del (p.Ser240_Asn247del)
+     Type         : N/A
+     Significance : ⚪ Uncertain Significance  (Uncertain significance)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[39] Variant ID   : 127803
+     Change       : NM_000546.6(TP53):c.-29+4A>C
+     Type         : N/A
+     Significance : ⚪ Uncertain Significance  (Uncertain significance)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+[40] Variant ID   : 246194
+     Change       : NM_000546.6(TP53):c.-42C>T
+     Type         : N/A
+     Significance : ⚪ Uncertain Significance  (Uncertain significance)
+     Condition    : Not specified
+     ────────────────────────────────────────────────────
+
+
+=================================================================
+  END OF REPORT — TP53 | 2026-04-26
+=================================================================

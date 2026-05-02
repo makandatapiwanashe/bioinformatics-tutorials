@@ -1,0 +1,60 @@
+=================================================================
+  GENE ANALYSIS REPORT
+  Generated: 2026-04-24 00:48:32
+  Accession : X53694
+  Gene      : Oryza sativa Waxy gene (GBSSI)
+=================================================================
+
+--- SECTION 1: Gene Overview ---
+Record ID   : X53694.1
+Organism    : Oryza sativa Japonica Group
+Total length: 5499 bp
+Total features: 31
+
+--- SECTION 2: Gene Structure ---
+Exons   : 13
+Introns : 13
+CDS length : 1830 bp (610 codons)
+Coding DNA : 33.3% of total gene
+Non-coding : 66.7% (introns + UTR + regulatory)
+
+--- SECTION 3: Protein ---
+Length         : 609 amino acids
+First 60 aa    : MSALTTSQLATSATGFGIADRSAPSSLLRHGFQGLKPRSPAGGDATSLSVTTSARATPKQ
+Last  20 aa    : APGIEGDEIAPLAKENVAAP
+Estimated MW   : ~67.0 kDa
+
+--- SECTION 4: Codon Usage ---
+Total codons    : 610
+Unique codons   : 54/64
+Overall GC%     : 61.6%
+Top 5 codons:
+  AAG (K): 36 times (5.9%)
+  GGC (G): 31 times (5.1%)
+  GAG (E): 31 times (5.1%)
+  ATC (I): 30 times (4.9%)
+  GAC (D): 27 times (4.4%)
+
+--- SECTION 5: E. coli Expression Check ---
+⚠️  Rare codons found: 23 total replacements needed
+  AGA (R): 1 → replace with CGT
+  AGG (R): 17 → replace with CGT
+  CTA (L): 1 → replace with CTG
+  CGG (R): 4 → replace with CGT
+
+--- SECTION 6: Codon Optimization ---
+Replacements made     : 23
+Protein integrity     : ✅ IDENTICAL
+Optimized sequence saved to: X53694_optimized.fasta
+
+--- SECTION 7: Key Residue Positions ---
+(First 10 positions of each catalytic residue type)
+  S (Serine): [2, 7, 12, 22, 25, 26, 39, 47, 49, 53]... (34 total)
+  H (Histidine): [30, 117, 154, 167, 236, 264, 469, 521] (8 total)
+  D (Aspartate): [20, 44, 103, 127, 131, 134, 145, 161, 166, 186]... (33 total)
+  C (Cysteine): [155, 202, 232, 262, 337, 487, 501, 503, 529, 563] (10 total)
+  K (Lysine): [36, 59, 97, 130, 142, 157, 173, 177, 181, 192]... (39 total)
+
+=================================================================
+  END OF REPORT — X53694 | 2026-04-24
+=================================================================

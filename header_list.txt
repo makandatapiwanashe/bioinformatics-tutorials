@@ -1,0 +1,6 @@
+>seq001 gene=GBSSI organism=Oryza_sativa length=1830 
+>seq002 gene=TP53 organism=Homo_sapiens length=1182 
+>seq003 gene=AMY1 organism=Homo_sapiens length=1524 
+>seq004 gene=GBSSI organism=Oryza_sativa length=980 
+>seq005 gene=PETase organism=Ideonella_sakaiensis length=876 
+>seq006 gene=AMY2 organism=Oryza_sativa length=1320 

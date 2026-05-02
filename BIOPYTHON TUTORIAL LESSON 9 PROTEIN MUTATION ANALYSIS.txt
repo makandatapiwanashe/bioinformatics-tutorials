@@ -1,0 +1,157 @@
+================================================================
+BIOPYTHON TUTORIAL — LESSON 9: PROTEIN MUTATION ANALYSIS
+Date: Wednesday, April 22, 2026
+================================================================
+
+OVERVIEW
+--------
+Mutations are changes in the DNA sequence that may or may not
+affect the protein produced. In this lesson we simulated 3 types
+of point mutations using Biopython on a rice Waxy gene sequence.
+
+================================================================
+TYPES OF MUTATIONS
+================================================================
+
+CATEGORY 1 — POINT MUTATIONS (single base change)
+--------------------------------------------------
+1. SILENT MUTATION
+   - DNA changes, but the amino acid stays the SAME
+   - Possible because the genetic code is degenerate
+     (multiple codons = same amino acid)
+   - Example: GCG → GCC (both = Alanine)
+   - Effect on protein: NONE
+   - Real example: SNPs between Japonica and Indica rice cultivars
+     that have no functional difference
+
+2. MISSENSE MUTATION
+   - DNA changes → DIFFERENT amino acid produced
+   - Most important type in protein engineering
+   - Can improve or destroy enzyme function depending on position
+   - Example (our code): Q (Glutamine) → K (Lysine) at position 6
+   - Real example: Sickle cell anaemia = 1 missense mutation
+     (Glutamate → Valine in haemoglobin)
+   - Real example: Wx^b allele in Japonica rice = missense mutation
+     that reduces amylose content → softer, stickier rice
+
+3. NONSENSE MUTATION
+   - DNA changes → creates a PREMATURE STOP CODON
+   - Ribosome stops reading early → truncated, usually useless protein
+   - Example (our code): Full 21 aa protein → only 2 aa fragment!
+   - Real example: Waxy mutants in rice where GBSSI is completely
+     knocked out → 0% amylose → fully glutinous rice
+
+CATEGORY 2 — FRAMESHIFT MUTATIONS (insertions/deletions)
+---------------------------------------------------------
+4. INSERTION
+   - Extra base(s) added into the sequence
+   - Shifts the entire reading frame downstream
+   - Usually catastrophic for protein function
+
+5. DELETION
+   - Base(s) removed from the sequence
+   - Shifts the entire reading frame downstream
+   - Usually catastrophic for protein function
+
+Note: If insertion/deletion is a multiple of 3 bases, the
+reading frame is preserved → only that region is affected
+
+CATEGORY 3 — CHROMOSOMAL MUTATIONS (large scale)
+-------------------------------------------------
+6. INVERSION    - A chunk of chromosome flips 180°
+7. TRANSLOCATION - Part of one chromosome moves to another
+8. DUPLICATION  - A region is copied and repeated
+9. LARGE DELETION - Entire chromosomal region is lost
+
+================================================================
+YOUR LESSON 9 CODE RESULTS — EXPLAINED
+================================================================
+
+Wild-type protein:  MDPSAQIAQFAAMAMQDQAMP  (21 amino acids)
+                    ← This is the reference / original sequence
+
+Mutation 1 (Silent):
+  DNA change:    GCG → GCC at position 15
+  Protein:       MDPSAQIAQFAAMAMQDQAMP  ← IDENTICAL to wildtype
+  Conclusion:    No effect — silent mutations are invisible
+                 to the protein
+
+Mutation 2 (Missense):
+  DNA change:    CAA → AAA at position ~16-18
+  Protein:       MDPSAKIAQFAAMAMQDQAMP
+  Change:        Position 6: Q (Glutamine) → K (Lysine)
+  Conclusion:    1 amino acid changed. In protein engineering,
+                 this is deliberate — you target specific residues
+                 at the active site to improve enzyme function
+
+Mutation 3 (Nonsense):
+  DNA change:    CCA → TGA (TGA = stop codon)
+  Protein:       MD  ← Only 2 amino acids survived!
+  Conclusion:    Premature stop codon destroyed the protein.
+                 Wildtype = 21 aa, Mutant = 2 aa
+
+================================================================
+MUTATION SUMMARY TABLE
+================================================================
+
+Mutation Type   | Protein Changed? | Length | Severity
+----------------|-----------------|--------|----------
+Wild-type       | (reference)     | 21 aa  | —
+Silent          | No              | 21 aa  | None
+Missense        | Yes (1 aa)      | 21 aa  | Low–High*
+Nonsense        | Yes (truncated) |  2 aa  | Usually fatal
+Frameshift Ins  | Yes (all after) | varies | Usually fatal
+Frameshift Del  | Yes (all after) | varies | Usually fatal
+
+*Missense severity depends on WHERE in the protein the change is:
+  - Active site mutation → likely destroys function
+  - Surface residue mutation → often tolerated
+  - Thermostability residue → can improve or reduce stability
+
+================================================================
+HOW THIS CONNECTS TO PROTEIN ENGINEERING
+================================================================
+
+In enzyme engineering (your new thread), you will:
+1. Identify the active site / catalytic residues of your enzyme
+   (done in Chimera — binding pocket analysis)
+2. Design DELIBERATE missense mutations at specific positions
+3. Predict whether the mutation improves or harms the enzyme
+   (using FoldX, DynaMut, or AlphaFold)
+4. Simulate the mutation in Python using Biopython (Lesson 9 code)
+5. Synthesize the mutant gene and test in the lab
+
+The 3 key questions in protein engineering:
+  → Does the mutation change thermostability?
+  → Does it change substrate specificity?
+  → Does it change catalytic rate (kcat/Km)?
+
+================================================================
+KEY BIOPYTHON CODE USED IN LESSON 9
+================================================================
+
+from Bio.Seq import Seq
+
+# Translate a DNA sequence
+protein = dna_seq.translate(to_stop=True)
+
+# Introduce a point mutation
+mutant = Seq(str(original).replace("OLD_CODON", "NEW_CODON"))
+
+# Compare wildtype vs mutant protein
+for i, (wt, mut) in enumerate(zip(str(protein_wt), str(protein_mut))):
+    if wt != mut:
+        print(f"Position {i+1}: {wt} → {mut}")
+
+================================================================
+FILES CREATED IN LESSON 9
+================================================================
+lesson9_mutations.py   — Main Python script
+
+================================================================
+NEXT STEPS
+================================================================
+Lesson 10 (next session): Phylogenetic trees from sequence data
+New Thread: Protein Engineering, Fusion Enzyme Design,
+            Mutation Engineering, Codon Optimization
+================================================================

@@ -1,0 +1,2 @@
+cd "C:\Users\DESKTOP VXTIR23XR\Downloads\Visual Studio Code"
+py biopython_intro.py
